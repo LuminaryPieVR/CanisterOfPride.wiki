@@ -4,6 +4,7 @@ VRChat avatar accessory - Hand held glass container with rainbow colored end cap
 
 [[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/COP_Canister_Poster.png|CanisterOfPride]]
 
+***
 # Prerequisites:
 This asset requires the VRChat SDK and two other free assets to operate as shown in CanisterOfPride_image.png.
 Please import these before importing LP_CanisterOfPride.unitypackage.
@@ -23,18 +24,23 @@ Please import these before importing LP_CanisterOfPride.unitypackage.
     This asset provides the hue shifting shader that is used to re-color the "hearts" sprite sheet.  
     It also provided the original art for the Hearts in the currently used sprite sheet.  
   
-# Instructions:
+***
+# Basic Instructions:
     1) Open Unity and import the three prerequisites listed above.
     2) Import LP_CanisterOfPride.
-    3) Drag prefab into the root of your avatar.
-    4) Add left wrist bone to constraint source.
-    5) Copy FX Animator into Avatar Descriptor.
-    6) Drag Menu into Avatar Descriptor.
-    7) Drag Parameters into Avatar Descriptor.
+    3) Drag LP_CanisterOfPride prefab into the root of your avatar.
+    4) Add the left wrist bone as the Source in the Parent Constraint in LP_CanisterOfPride object.
+    5) Adjust position, rotation and scale of CanisterOfPride object so it fits in the left hand.
+    6) In the Avatar Descriptor, under Playable Layers: Place COP_FX_Controller into the FX layer.
+    7) In the Avatar Descriptor, under Expressions: Place COP_VRCExpressionMenu into the Menu slot.
+    8) In the Avatar Descriptor, under Expressions: Place COP_VRCExpressionParameters into the Parameters slot.
+    9) Build & Publish.
 
-|  
-|  
-|  
+***
+# Detailed Instructions:
+Detailed instructions coming soon.
+
+***
 **Thank You,**  
 **LuminaryPie**  
 [[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/pie_256x256.png|PieIcon]]
