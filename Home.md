@@ -2,8 +2,9 @@
 
 VRChat avatar accessory - Hand held glass container with rainbow colored end caps and particle stream inside.
 
-[[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/COP_Canister_Poster.png|alt=Canister]]
+[[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/COP_Canister_Poster.png|Canister]]
 
+# Prerequisites:
 This asset requires the VRChat SDK and two other free assets to operate as shown in CanisterOfPride_image.png.
 Please import these before importing LP_CanisterOfPride.unitypackage.
 
@@ -17,7 +18,10 @@ Please import these before importing LP_CanisterOfPride.unitypackage.
 ### 3) Free asset from Unity Asset Store  
     Search Asset Store for "**Animated Match 3 Gems + Hue Shift Sprites Shaders**" (sorry, web page not available)  
     This asset provides the hue shifting shader that is used to re-color the "hearts" sprite sheet.  
-    It also provided the original art for the Hearts in the currently used sprite sheet.
-
-Thank You,
-LuminaryPie
+    It also provided the original art for the Hearts in the currently used sprite sheet.  
+|  
+|  
+|  
+**Thank You,**  
+**LuminaryPie**  
+[[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/COP_Canister_Poster.png|Pie]]
