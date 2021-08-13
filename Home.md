@@ -13,15 +13,22 @@ Please import these before importing LP_CanisterOfPride.unitypackage.
 
 ### 2) Poiyomi Toon Shader (free)  
     https://github.com/poiyomi/PoiyomiToonShader  
-    Poiyomi Shader was used to add glitter to the end caps of the canister.
+    Poiyomi Shader is used to add glitter to the end caps of the canister.
 
 ### 3) Free asset from Unity Asset Store  
     Search Asset Store for "**Animated Match 3 Gems + Hue Shift Sprites Shaders**" (sorry, web page not available)  
     This asset provides the hue shifting shader that is used to re-color the "hearts" sprite sheet.  
     It also provided the original art for the Hearts in the currently used sprite sheet.  
+
+# Instructions:
+This example uses Vket-chan Plus+ to demonstrate how to install the Canister of Pride on your avatar.  
+https://www.v-market.work/ec/items/3755/detail/  
+(please note that Vket-chan Plus+ also requires paid asset "**Dynamic Bone**" from the Unity Asset Store)
+
+
 |  
 |  
 |  
 **Thank You,**  
 **LuminaryPie**  
-[[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/COP_Canister_Poster.png|Pie]]
+[[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/pie_256x256.png|Pie]]
