@@ -25,10 +25,13 @@ Please import these before importing LP_CanisterOfPride.unitypackage.
     It also provided the original art for the Hearts in the currently used sprite sheet.  
 
 # Instructions:
-This example uses Vket-chan Plus+ to demonstrate how to install the Canister of Pride on your avatar.  
-Vket-chan Plus+: https://www.v-market.work/ec/items/3755/detail/  
-(please note that Vket-chan Plus+ also requires paid asset "**Dynamic Bone**" from the Unity Asset Store)
-
+    1) Open Unity and import the three prerequisites listed above.
+    2) Import LP_CanisterOfPride.
+    3) Drag prefab into the root of your avatar.
+    4) Add left wrist bone to constraint source.
+    5) Copy FX Animator into Avatar Descriptor.
+    6) Drag Menu into Avatar Descriptor.
+    7) Drag Parameters into Avatar Descriptor.
 
 |  
 |  
