@@ -7,13 +7,16 @@ VRChat avatar accessory - Hand held glass container with rainbow colored end cap
 This asset requires two other free assets to operate as shown in CanisterOfPride_image.png.
 Please import these before importing LP_CanisterOfPride.unitypackage.
 
-1) Free asset from Unity Asset Store
-    "Animated Match 3 Gems + Hue Shift Sprites Shaders"
-    This asset provides the hue shifting shader that is used to re-color the "hearts" sprite sheet.
+1) VRChat SDK 3.0
+    https://vrchat.com/home/download
 
 2) Poiyomi Toon Shader (free)
     https://github.com/poiyomi/PoiyomiToonShader
     Poiyomi Shader was used to add glitter to the end caps of the canister.
+
+3) Free asset from Unity Asset Store
+    Search Asset Store for "Animated Match 3 Gems + Hue Shift Sprites Shaders"
+    This asset provides the hue shifting shader that is used to re-color the "hearts" sprite sheet. It also provided the original art for the Hearts in the currently used sprite sheet.
 
 Thank You,
 LuminaryPie
