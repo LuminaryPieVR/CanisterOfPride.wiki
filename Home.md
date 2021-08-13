@@ -1,18 +1,20 @@
 # Welcome to the "Canister of Pride" wiki!
-
+  
 VRChat avatar accessory - Hand held glass container with rainbow colored end caps and particle stream inside.
-
+  
 [[https://github.com/LuminaryPieVR/CanisterOfPride/blob/main/Images/COP_Canister_Poster.png|CanisterOfPride]]
-
+***
+# Get Latest Revision:
+[**Get Latest Revision**](https://github.com/LuminaryPieVR/CanisterOfPride/raw/main/LP_CanisterOfPride.unitypackage)
 ***
 # Prerequisites:
 This asset requires the VRChat SDK and two other free assets to operate as shown in CanisterOfPride_image.png.
 Please import these before importing LP_CanisterOfPride.unitypackage.
-
+  
 ### 1) VRChat SDK 3.0  
     Get latest SDK from here:
 [[VRChat SDK|https://vrchat.com/home/download]]
-
+  
 ### 2) Poiyomi Toon Shader (free)  
     Poiyomi Shader is used to add glitter to the end caps of the canister.  
 [[Poiyomi Toon Shader|https://github.com/poiyomi/PoiyomiToonShader]]
