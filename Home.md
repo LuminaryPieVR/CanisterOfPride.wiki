@@ -15,15 +15,14 @@ Please import these before importing LP_CanisterOfPride.unitypackage.
 ### 2) Poiyomi Toon Shader (free)  
     Poiyomi Shader is used to add glitter to the end caps of the canister.  
 [[Poiyomi Toon Shader|https://github.com/poiyomi/PoiyomiToonShader]]
-    
-
+  
 ### 3) Free asset from Unity Asset Store  
     Sorry, no link. (web page not available)  
   
     Search Asset Store for "Animated Match 3 Gems + Hue Shift Sprites Shaders"  
     This asset provides the hue shifting shader that is used to re-color the "hearts" sprite sheet.  
     It also provided the original art for the Hearts in the currently used sprite sheet.  
-
+  
 # Instructions:
     1) Open Unity and import the three prerequisites listed above.
     2) Import LP_CanisterOfPride.
